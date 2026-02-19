@@ -53,9 +53,6 @@ code {
     body {
         @apply bg-[#050505] text-foreground;
     }
-    html {
-        @apply dark;
-    }
 }
 
 @layer base {
